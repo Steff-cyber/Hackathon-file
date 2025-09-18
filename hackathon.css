@@ -1,0 +1,202 @@
+body{
+    overflow-x: hidden;
+}
+.homePage{
+    width: 100%;
+    height: 100vh;
+    background-image: url(/Hackathon/images/Afri-\ section1\ background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-top: -10px;
+    padding: 20px 0;
+    right: -2;
+    left: -2;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+nav{
+    display: flex;
+    height: 80px;
+    width: 90% ;
+    justify-content: space-between;
+    background-color: rgba(40, 40, 40, 0.5);
+    border-radius: 60px;
+    padding: 10px 20px;
+    align-items: center;
+    color: white;
+    justify-self: center;
+}
+.navleft{
+    font-size: 30px;
+    font-weight: bolder;
+}
+.navright{
+    display: flex;
+    gap: 30px;
+    font-size: 20px;
+    align-items: center;
+
+}
+.contact{
+    width: 100px;
+    height: 50px;
+    border: none;
+    border-radius: 25px;
+    background-color: #a8622a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content:center;
+}
+.contact:hover{
+    background-color: #6c3f1c;
+}
+.firstPage{
+    width: 100%;
+    height: 70vh;
+    padding:0 40px ;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.firstPage h3{
+    font-size: 30px;
+    font-weight: lighter;
+    margin-bottom: -30px;
+}
+.firstPage h1{
+    font-size:50px ;
+    font-weight: bolder;
+    margin-bottom: -20px;
+
+}
+.firstPage p{
+    font-size: 20px;
+}
+.secondPage{
+    width: 100%;
+    height: 80vh;
+    background-color: #e9d0bf;
+    display: flex;
+    padding: 100px 60px ;
+    gap: 80px;
+}
+.scndPgText{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.scndPgText h1 {
+    color: #b3692e;
+    font-size: 50px;
+    font-weight: normal ;
+}
+.aboutSubH{
+    display: flex;
+}
+.aboutSubH b{
+    font-size: 30px;
+}
+.scndPgText p{
+    font-size: 20px;
+}
+.thirdPage{
+    margin-top:-20px ;
+    left: -3;
+    right: -1;
+    width: 100%;
+    height: 60vh;
+    background-image: url(/Hackathon/images/Afri-\ thirdpage\ background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: overlay;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.thrdPgHeading{
+    display: flex;
+    align-self: center;
+    justify-self: center;
+    color: white;
+}
+.thrdPgCards{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    
+}
+.cards{
+    width:300px;
+    height: 180px;
+    border: none;
+    border-radius: 20px;
+    background-color:#3f3e3ea9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.cardcircle{
+    width: 50px;
+    margin-bottom: -13px;
+    height: 50px;
+    border-radius: 50%;
+    background-color:#b3692e ;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-justify: center;
+    text-align: center;
+    justify-content: center;
+    align-items: items: center;
+}
+.cards h3{
+    font-size: 30px;
+    color: white;
+    margin-bottom: -10px;
+    
+}
+.cards p{
+    color: white;
+    align-self: center;
+    text-align: center;
+}
+
+.fourthPage{
+    width: 100%;
+    height:70vh;
+    background-color:#e9d0bf;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.fourthPage h1{
+    font-size: 50px;
+    color: #b3692e;
+}
+.subDest{
+    display: flex;
+    gap: 30px;
+}
+.destHeading{
+    width: 180px;
+    height: 50px;
+    border: 1px solid #b3692e;
+    border-radius: 30px;
+    color: #b3692e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.destHeading:hover{
+    background-color: #b3692e;
+    color: white;
+}
